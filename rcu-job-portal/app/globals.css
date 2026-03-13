@@ -4,9 +4,9 @@
 
 @layer base {
   :root {
-    --color-bg: #020817;
-    --color-surface: #0f172a;
-    --color-border: #1e293b;
+    --color-bg: #fcfcfc;
+    --color-surface: #9e9e9f;
+    --color-border: #3a3a3a;
   }
 
   * {
