@@ -34,7 +34,7 @@ export default async function HomePage() {
   const [stats, featuredJobs] = await Promise.all([getStats(), getFeaturedJobs()])
 
   return (
-    <div className="min-h-screen bg-slate-950">
+    <div className="min-h-screen ">
       <Navbar />
 
       {/* Hero Section */}

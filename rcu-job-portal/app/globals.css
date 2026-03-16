@@ -10,7 +10,7 @@
   }
 
   * {
-    @apply border-slate-800;
+    @apply border-slate-100;
   }
 
   html {
